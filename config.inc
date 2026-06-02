@@ -102,7 +102,6 @@
 #define OUT2P_FREQS             10000000
 
 #define OUT2N_PRESENT           1
-#define OUT2N_PRESENT           1
 #define OUT2N_LABEL             "SMA2_OUT"
 #define OUT2N_TYPE              "ext"
 #define OUT2N_ESYNC             1
