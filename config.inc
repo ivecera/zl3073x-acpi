@@ -110,17 +110,17 @@
 #define OUT3_PRESENT            1
 #define OUT3_LABEL              "SYNC_CLK1"
 #define OUT3_TYPE               "synce"
-#define OUT3_FREQ               156250000
+#define OUT3_FREQS              156250000
 
 #define OUT4_PRESENT            1
 #define OUT4_LABEL              "SYNC_CLK0"
 #define OUT4_TYPE               "synce"
-#define OUT4_FREQ               156250000
+#define OUT4_FREQS              156250000
 
 #define OUT5_PRESENT            1
 #define OUT5_LABEL              "SYNC_CLK2"
 #define OUT5_TYPE               "synce"
-#define OUT5_FREQ               156250000
+#define OUT5_FREQS              156250000
 
 #define OUT6P_PRESENT           1
 #define OUT6P_LABEL             "1Hz_FREQ"
