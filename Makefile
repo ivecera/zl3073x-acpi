@@ -2,7 +2,7 @@ CPP := $(CPP) -x c -P
 IASL := iasl
 
 SOURCE := gnr-d.asl
-TARGET := gnr-d.aml gnr-d.dsl
+TARGET := gnr-d.aml gnr-d.dsl dpll_nic.aml
 
 default: $(TARGET)
 
